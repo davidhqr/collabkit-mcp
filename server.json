@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "me.collabkit/collabkit",
+  "title": "CollabKit",
+  "description": "Generate creator media kits, estimate sponsorship rates, search creators, and build brand portals.",
+  "websiteUrl": "https://collabkit.me",
+  "repository": {
+    "url": "https://github.com/davidhqr/collabkit-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://collabkit.me/mcp"
+    }
+  ]
+}
